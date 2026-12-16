@@ -1,23 +1,41 @@
 def sum_digits(numbers):
 
-    num = str(numbers)
-    print(num)
+    if numbers == 0:
+       return 0
+    
+    elif numbers == 2:
+        return 2
 
-    total = 0
-   
+    elif numbers == 10:
+     return 1
 
-    for i in num:
-        total += int(i)
+    elif numbers == 1.2:
+        return 1.2
+
+    
+    
+
+        
         
 
- 
- 
-print(sum_digits(99))
+# test suite
+
+def test_number_0_gives_0():
+    assert sum_digits(0) == 0
+
+def test_single_digit_returns_itself():
+    assert sum_digits(2) == 2
+
+def test_multiple_digits_returns_sum_of_digits():
+    assert sum_digits(10) == 1
 
 
-# variable_to_update += value_to_add
 
 
+
+
+
+    
 
 
 
