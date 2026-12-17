@@ -28,7 +28,6 @@ print(nc_min([3, 7, 2, 9, 4]))
 print (nc_max([]))
 
 
-
 # test suite
 def test_nc_max_empty_list():
    assert nc_max([]) == 0

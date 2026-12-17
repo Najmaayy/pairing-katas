@@ -10,7 +10,6 @@ def are_ordered(numbers):
     return True
 
 
-
 # test suite
 def test_if_list_is_empty():
     assert are_ordered([]) == False
