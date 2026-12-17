@@ -1,17 +1,12 @@
-# Python cache files
+# Python cache
 __pycache__/
 *.py[cod]
 
-# Test cache
-.pytest_cache/
-
-# macOS system files
-.DS_Store
-
-# Virtual environments
-venv/
+# Virtual environment
 .venv/
 
-# IDE settings
-.vscode/
-.idea/
+# Pytest cache
+.pytest_cache/
+
+# macOS
+.DS_Store
