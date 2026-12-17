@@ -3,10 +3,10 @@ __pycache__/
 *.py[cod]
 
 # Virtual environment
-.venv/
+project-setup/.venv/
 
 # Pytest cache
-.pytest_cache/
+project-setup/.pytest_cache/
 
 # macOS
 .DS_Store
