@@ -3,27 +3,23 @@ def are_ordered(numbers):
     if numbers == []:
         return False
 
-    biggest = numbers[0]
+    for i in range(len(numbers)-1):
+        if numbers [i] > numbers [i + 1]:
+            return False
 
-    for i in numbers[1:]:
-        if i > biggest:
-            biggest = i
-        else:
-            return False  
-
-    return True 
-
-print(are_ordered([]))
-print(are_ordered([1,2,3,4]))
-print(are_ordered([1,2,4,2,1]))
+    return True
 
 
-# 1. write a function called are_ordered
-# 2. function takes a list of numbers = [1,2,3,4,5]
-# 3. it returns true if the numbers are ascending 
-# 4.returns false if they are not 
-# 5. if list is empty it should return false
 
+# test suite
+def test_if_list_is_empty():
+    assert are_ordered([]) == False
+
+def test_numbers_are_ascending():
+    assert are_ordered([22,35,66,111]) == True
+
+def test_numbers_are_descending():
+    assert are_ordered([777,56,3,1,0]) == False
 
 
 
